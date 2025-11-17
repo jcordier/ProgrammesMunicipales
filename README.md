@@ -12,7 +12,7 @@ Application web permettant de comparer des programmes électoraux dans le cadre 
 
 ```bash
 
-git clone <url-du-repo>
+git clone https://github.com/jcordier/ProgrammesMunicipales.git
 ```
 
 2\. Installer les dépendances :
