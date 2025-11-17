@@ -1,80 +1,52 @@
-# \# Application de comparaison de programmes municipaux
+# Application de comparaison de programmes municipaux
+
+
+Application web permettant de comparer des programmes électoraux dans le cadre des élections municipales en France. Le projet est développé en Python en s'appuyant sur l'environnement Django.
+ 
+
+## Installation
 
 # 
 
-# Application web permettant de comparer des programmes électoraux dans le cadre des élections municipales en France. Le projet est développé en Python en s'appuyant sur l'environnement Django.
+1\. Cloner le dépôt :
 
-# 
+```bash
 
-# \## Installation
+git clone <url-du-repo>
+```
 
-# 
+2\. Installer les dépendances :
 
-# 1\. Cloner le dépôt :
+```bash
 
-# &nbsp;  ```bash
+pip install -r requirements.txt
 
-# &nbsp;  git clone <url-du-repo>
+```
 
-# &nbsp;  ```
+3\. Appliquer les migrations :
 
-# 2\. Installer les dépendances :
+```bash
 
-# &nbsp;  ```bash
+python manage.py migrate
 
-# &nbsp;  pip install -r requirements.txt
+```
+## Exécution
 
-# &nbsp;  ```
+ ```bash
+python manage.py runserver
+```
 
-# 3\. Appliquer les migrations :
+## Versions utilisées
 
-# &nbsp;  ```bash
+Les dépendances complètes sont disponibles dans le fichier `requirements.txt`. Les versions actuellement présentes sont anciennes et destinées à une future mise à jour.
 
-# &nbsp;  python manage.py migrate
+## Structure du projet
 
-# &nbsp;  ```
+- `src/` : code applicatif
 
-# 
+- `manage.py` : commande principale Django
 
-# \## Exécution
+- `requirements.txt` : dépendances du projet
 
-# 
-
-# ```bash
-
-# python manage.py runserver
-
-# ```
-
-# 
-
-# \## Versions utilisées
-
-# 
-
-# Les dépendances complètes sont disponibles dans le fichier `requirements.txt`. Les versions actuellement présentes sont anciennes et destinées à une future mise à jour.
-
-# 
-
-# \## Structure du projet
-
-# 
-
-# \- `src/` : code applicatif
-
-# \- `manage.py` : commande principale Django
-
-# \- `requirements.txt` : dépendances du projet
-
-# 
-
-# \## Auteurs
-
-# 
-
-# Projet initialement développé par Jérémy CORDIER, Rémi CAILLATE et Armando FEMAT.
-
-# 
-
-# 
-
+## Auteurs
+Projet initialement développé par Jérémy CORDIER, Rémi CAILLATE et Armando FEMAT.
